@@ -1,0 +1,113 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+header{
+    background-image: url(images/bg.png);
+    background-size: cover;
+    height: 800px;
+}
+.container{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+}
+.logo img{
+    margin: 28px 0px 0px 50px;
+    height: 40px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin: 28px 0px 0px 30px;
+}
+nav ul .edit{
+    /* margin-top: 10px; */
+    color: wheat;
+    text-decoration: line-through;
+    font-family: 'Courier New', Courier, monospace;
+}
+nav ul li .span{
+    /* margin-top: -5px; */
+    color: white;
+    text-decoration: none;
+font-family: 'Courier New', Courier, monospace;
+}
+nav ul li .span:hover{
+    color: wheat;
+    text-decoration: line-through;
+    font-size: 20px;
+}
+.Call {
+    color: white;
+    margin: 28px 0px 0px 0px;
+}
+.Call a{
+    color: white;
+}
+.btn{
+    margin: 20px 10px 0px 0px;
+   height: 40px;
+   width: 130px;
+   background-color: orangered;
+   border: 0px;
+   
+}
+.btn:hover{
+    background-color: orange;
+    transition: 0.5s;
+}
+.btn a{
+    font-family: 'Times New Roman', Times, serif;
+    /* font-weight: bolder; */
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    
+}
+.style{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+.content img{
+    margin: 100px 0px 0px 50px;
+}
+.content h3{
+    font-size: 30px;
+    color: rgb(211, 152, 42);
+    margin: 20px 0px 0px 40px;
+}
+.content h1{
+    color: white;
+    font-size: 70px;
+    margin: 20px 0px 0px 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.content p{
+    color: white;
+    font-size: 20px;
+    margin: 10px 0px 0px 40px;
+    width: 80%;
+}
+.img img{
+    height: 90%;
+    margin: 70px 40px 0px 0px;
+}
+.btn2{
+    margin: 60px 0px 0px 40px;
+    background: orangered;
+    padding: 10px 15px;
+    border-style: none;
+    border-radius: 3px;
+    height: 50px;
+    /* outline: none; */
+}
+.btn2:hover{
+    background-color: orange;
+    transition: 0.5s;
+}
+.btn2 a{
+    text-decoration: none;
+    color: white;
+}
